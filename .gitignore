@@ -1,0 +1,38 @@
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.coverage
+coverage.xml
+
+# IDE/editor settings
+.idea/
+.vscode/
+.DS_Store
+
+# Local agent/tool state
+.agents/
+.codex/
+
+# Project data files
+data/*
+!data/.gitkeep
+
+# Logs
+*.log
